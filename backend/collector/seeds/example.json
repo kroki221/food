@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Пример поставщика (демо-источник)",
+    "category": "Овощи, фрукты, бакалея",
+    "products": "Демонстрационная запись для статического источника коллектора",
+    "city": "Екатеринбург",
+    "region": "Свердловская область",
+    "website": "https://example-supplier.ru/",
+    "phone": null,
+    "email": null,
+    "address": null,
+    "source": "seeds/example.json",
+    "min_order": null,
+    "delivery": null,
+    "certificates": null,
+    "price": null,
+    "notes": "Запись из демонстрационного сид-файла, показывает работу StaticSource."
+  }
+]

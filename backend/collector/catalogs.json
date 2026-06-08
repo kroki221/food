@@ -1,0 +1,42 @@
+[
+  {
+    "preset": "optlist",
+    "name": "Optlist — продукты оптом, Екатеринбург",
+    "list_url": "https://optlist.ru/suppliers/produkty-optom/ekaterinburg--1486209?page={page}",
+    "link_pattern": "optlist\\.ru/company/",
+    "category": null,
+    "pages": 2,
+    "limit": 25,
+    "enabled": true
+  },
+  {
+    "preset": "flagma",
+    "name": "Flagma — продукты питания, Екатеринбург",
+    "list_url": "https://flagma.ru/ekb/produkty-pitaniya/?page={page}",
+    "link_pattern": "flagma\\.ru/.+/company-",
+    "category": null,
+    "pages": 2,
+    "limit": 25,
+    "enabled": true
+  },
+  {
+    "preset": "pulscen",
+    "name": "Pulscen — продукты питания, Екатеринбург",
+    "list_url": "https://ekb.pulscen.ru/firms/produkty_pitaniya?page={page}",
+    "link_pattern": "pulscen\\.ru/firms/\\d+",
+    "category": null,
+    "pages": 2,
+    "limit": 25,
+    "enabled": true
+  },
+  {
+    "preset": "vsepostavshiki",
+    "name": "ВсеПоставщики — продукты питания, Екатеринбург",
+    "list_url": "https://vsepostavshiki.ru/produkty-pitanija/postavshiki-ekaterinburg?page={page}",
+    "link_pattern": "vsepostavshiki\\.ru/.+/postavshik",
+    "category": null,
+    "pages": 2,
+    "limit": 25,
+    "enabled": false
+  }
+]

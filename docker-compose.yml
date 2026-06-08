@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    image: food-suppliers-ekb
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      CORS_ORIGINS: "*"
+    volumes:
+      - ./backend/data/suppliers.json:/app/backend/data/suppliers.json:ro
+    restart: unless-stopped

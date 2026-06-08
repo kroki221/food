@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поставщики продуктов питания — Екатеринбург и Свердловская область</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">П</span>
+        <div class="brand-text">
+          <strong>ПоставкиЕкатеринбург</strong>
+          <span>Екатеринбург и Свердловская область</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-stat" id="topbar-stat"></div>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Сменить тему"></button>
+      </div>
+    </div>
+    <div class="wrap hero">
+      <div class="searchbar">
+        <span class="search-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+        <input type="search" id="search" placeholder="Поиск по названию или товару — например, «мука», «индейка», «упаковка»">
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="chips" id="category-chips"></nav>
+
+    <section class="toolbar">
+      <div class="toolbar-filters">
+        <select id="city"><option value="">Все города</option></select>
+        <select id="sort">
+          <option value="readiness">Сначала готовые к контакту</option>
+          <option value="name">По названию</option>
+        </select>
+      </div>
+      <div class="toolbar-right">
+        <p id="status" class="status"></p>
+        <button id="export" class="export-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          Экспорт в Excel
+        </button>
+      </div>
+    </section>
+
+    <section class="layout">
+      <div>
+        <div id="results" class="grid"></div>
+        <div id="empty" class="empty hidden">
+          <span class="empty-emoji">🔍</span>
+          <p>Ничего не нашлось. Попробуйте изменить запрос или сбросить фильтры.</p>
+          <button id="reset" class="primary">Сбросить фильтры</button>
+        </div>
+      </div>
+      <aside id="compare-panel" class="compare hidden">
+        <div class="compare-head">
+          <h2>Сравнение</h2>
+          <button id="compare-clear" class="link">Очистить</button>
+        </div>
+        <div id="compare-body"></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">Данные собраны из открытых источников · прототип сервиса</div>
+  </footer>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="compare-modal" class="cmp-modal hidden">
+    <div class="cmp-card">
+      <button id="cmp-close" class="modal-close">×</button>
+      <h2 class="cmp-title">Матрица решения</h2>
+      <div id="cmp-body"></div>
+    </div>
+  </div>
+
+  <script src="js/api.js?v=3"></script>
+  <script src="js/state.js?v=3"></script>
+  <script src="js/render.js?v=3"></script>
+  <script src="js/compare.js?v=3"></script>
+  <script src="js/app.js?v=3"></script>
+</body>
+</html>
